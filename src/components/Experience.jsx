@@ -1,0 +1,27 @@
+import SectionHeading from "./SectionHeading";
+import { experiences } from "../data/portfolio";
+
+export default function Experience() {
+  return (
+    <section className="section-shell content-section" id="experience">
+      <SectionHeading eyebrow="Where I've contributed" title="Experience" description="Internships across software development, databases and IT operations." />
+      <div className="experience-list">
+        {experiences.map((item, index) => (
+          <article className="experience-item" key={item.company}>
+            <div className="experience-index">{String(index + 1).padStart(2, "0")}</div>
+            <div className="experience-company">
+              <h3>{item.company}</h3>
+              <span>{item.companyFull}</span>
+              <span>{item.period}</span>
+            </div>
+            <div className="experience-detail">
+              <h4>{item.role}</h4>
+              <p>{item.description}</p>
+              <div className="tag-list">{item.tags.map(tag => <span className="tag" key={tag}>{tag}</span>)}</div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
