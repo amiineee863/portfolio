@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github } from "lucide-react";
+import { ArrowUpRight, Github, Globe } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { profile, projects } from "../data/portfolio";
 
@@ -31,14 +31,19 @@ export default function Projects() {
                     <Github size={15} /> {link.label} <ArrowUpRight size={14} />
                   </a>
                 ))}
+                {project.demo && (
+                  <a href={project.demo} target="_blank" rel="noreferrer">
+                    <Globe size={15} /> Live demo <ArrowUpRight size={14} />
+                  </a>
+                )}
               </div>
             </div>
             <a
               className="project-visual"
-              href={project.links[project.links.length - 1].url}
+              href={project.demo || project.links[project.links.length - 1].url}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${project.name} on GitHub`}
+              aria-label={project.demo ? `${project.name} live demo` : `${project.name} on GitHub`}
             >
               {project.image ? (
                 <img src={project.image} alt={`${project.name} screenshot`} loading="lazy" />
