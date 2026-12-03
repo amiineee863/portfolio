@@ -92,7 +92,8 @@ export const projects = [
     ],
     stack: ["Java 21", "Spring Boot 4", "Spring AI", "PostgreSQL", "React", "TypeScript", "Docker"],
     links: [{ label: "GitHub", url: repo("StaffUp") }],
-    image: "",
+    demo: "https://staffup.onrender.com",
+    image: asset("projects/staffup.png"),
     mark: "SU",
   },
   {
