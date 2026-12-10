@@ -176,3 +176,10 @@
   .site-footer { flex-wrap: wrap; justify-content: space-between; }
   .site-footer span:nth-of-type(1) { order: 3; width: 100%; }
 }
+
+/* yellow hover: wordmark + CV download buttons */
+.wordmark { transition: color .2s ease; }
+.wordmark:hover, .site-footer .wordmark:hover { color: #facc15; }
+.resume-button, a.button[download] { transition: background-color .2s ease, border-color .2s ease, color .2s ease; }
+.resume-button:hover, a.button[download]:hover { background: #facc15; border-color: #facc15; color: #111111; opacity: 1; }
+.main-nav .nav-resume-mobile:hover { color: #facc15 !important; }
