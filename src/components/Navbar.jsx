@@ -1,33 +1,35 @@
 import { useState } from "react";
 import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import { profile } from "../data/portfolio";
+import { useLang } from "../i18n";
 
 const links = [
-  ["About", "#about"],
-  ["Experience", "#experience"],
-  ["Projects", "#projects"],
-  ["Skills", "#skills"],
-  ["Education", "#education"],
+  [{ en: "About", fr: "À propos" }, "#about"],
+  [{ en: "Experience", fr: "Expérience" }, "#experience"],
+  [{ en: "Projects", fr: "Projets" }, "#projects"],
+  [{ en: "Skills", fr: "Compétences" }, "#skills"],
+  [{ en: "Education", fr: "Formation" }, "#education"],
   ["Contact", "#contact"],
 ];
 
-export default function Navbar({ theme, onToggleTheme }) {
+export default function Navbar({ theme, onToggleTheme, onToggleLang }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { lang, t } = useLang();
 
   const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className="site-header">
-      <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Back to home">
+      <a className="wordmark" href="#home" onClick={closeMenu} aria-label={t({ en: "Back to home", fr: "Retour à l'accueil" })}>
         {profile.shortName}
       </a>
 
-      <nav className={`main-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">
+      <nav className={`main-nav ${menuOpen ? "is-open" : ""}`} aria-label={t({ en: "Main navigation", fr: "Navigation principale" })}>
         {links.map(([label, href]) => (
-          <a key={href} href={href} onClick={closeMenu}>{label}</a>
+          <a key={href} href={href} onClick={closeMenu}>{t(label)}</a>
         ))}
         <a className="nav-resume-mobile" href={profile.resume} download onClick={closeMenu}>
-          <Download size={15} /> Download CV
+          <Download size={15} /> {t({ en: "Download CV", fr: "Télécharger le CV" })}
         </a>
       </nav>
 
@@ -35,11 +37,25 @@ export default function Navbar({ theme, onToggleTheme }) {
         <a className="resume-button" href={profile.resume} download>
           <Download size={14} /> CV
         </a>
-        <button className="theme-toggle" onClick={onToggleTheme} aria-label={`Switch to ${theme === "light" ? "dark" : "light"} theme`}>
+        <button
+          className={`theme-toggle lang-toggle ${lang === "fr" ? "is-on" : ""}`}
+          onClick={onToggleLang}
+          aria-label={lang === "en" ? "Passer en français" : "Switch to English"}
+        >
+          <span className="lang-label">{lang.toUpperCase()}</span>
+          <span className="toggle-track"><span className="toggle-thumb" /></span>
+        </button>
+        <button
+          className={`theme-toggle ${theme === "dark" ? "is-on" : ""}`}
+          onClick={onToggleTheme}
+          aria-label={theme === "light"
+            ? t({ en: "Switch to dark theme", fr: "Passer au thème sombre" })
+            : t({ en: "Switch to light theme", fr: "Passer au thème clair" })}
+        >
           {theme === "light" ? <Sun size={17} /> : <Moon size={17} />}
           <span className="toggle-track"><span className="toggle-thumb" /></span>
         </button>
-        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen}>
+        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={t({ en: "Toggle navigation", fr: "Afficher la navigation" })} aria-expanded={menuOpen}>
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
       </div>

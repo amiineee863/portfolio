@@ -1,19 +1,22 @@
 import { ArrowDownRight, ArrowUpRight, Download, MapPin } from "lucide-react";
 import { profile } from "../data/portfolio";
+import { useLang } from "../i18n";
 
 export default function Home() {
+  const { t } = useLang();
+
   return (
     <section className="hero section-shell" id="home">
       <div className="hero-copy">
-        <p className="hero-kicker">Hi, I'm</p>
+        <p className="hero-kicker">{t({ en: "Hi, I'm", fr: "Bonjour, je suis" })}</p>
         <h1>{profile.firstName}<br />{profile.lastName}</h1>
-        <p className="hero-intro">{profile.headline}</p>
+        <p className="hero-intro">{t(profile.headline)}</p>
         <div className="hero-actions">
           <a className="button button-dark" href={profile.resume} download>
-            <Download size={16} /> Download CV
+            <Download size={16} /> {t({ en: "Download CV", fr: "Télécharger le CV" })}
           </a>
           <a className="button button-outline" href="#projects">
-            View projects <ArrowDownRight size={16} />
+            {t({ en: "View projects", fr: "Voir les projets" })} <ArrowDownRight size={16} />
           </a>
         </div>
         <div className="social-links">

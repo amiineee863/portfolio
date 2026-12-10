@@ -5,11 +5,16 @@ export const profile = {
   lastName: "HADJ ALI",
   shortName: "Elamine.",
   location: "Lille, France",
-  role: "Full-stack developer",
-  headline: "M1 MIAGE student and full-stack developer (Spring Boot, Django, React). Looking for an internship this year.",
-  intro:
-    "I'm a first-year Master's student in MIAGE at Université de Lille. Before that, I did two years of preparatory classes and an engineering year in information systems at École Nationale Polytechnique d'Oran.",
-  availability: "Looking for an internship this year",
+  role: { en: "Full-stack developer", fr: "Développeur full-stack" },
+  headline: {
+    en: "M1 MIAGE student and full-stack developer (Spring Boot, Django, React). Looking for an internship this year.",
+    fr: "Étudiant en M1 MIAGE et développeur full-stack (Spring Boot, Django, React). À la recherche d'un stage cette année.",
+  },
+  intro: {
+    en: "I'm a first-year Master's student in MIAGE at Université de Lille. Before that, I did two years of preparatory classes and an engineering year in information systems at École Nationale Polytechnique d'Oran.",
+    fr: "Je suis étudiant en première année de Master MIAGE à l'Université de Lille. Auparavant, j'ai suivi deux années de classes préparatoires et une année du cycle ingénieur en systèmes d'information à l'École Nationale Polytechnique d'Oran.",
+  },
+  availability: { en: "Looking for an internship this year", fr: "À la recherche d'un stage cette année" },
   email: "hadjali.mohamed.elamine@gmail.com",
   github: "https://github.com/amiineee863",
   linkedin: "https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/",
@@ -19,58 +24,72 @@ export const profile = {
 
 export const education = [
   {
-    period: "2026 — present",
+    period: { en: "2026 — present", fr: "2026 — aujourd'hui" },
     title: "Master 1 MIAGE",
     organization: "Université de Lille",
     detail: "Villeneuve-d'Ascq, France",
   },
   {
     period: "2025 — 2026",
-    title: "Engineering cycle — Information Systems Engineering and Management",
+    title: {
+      en: "Engineering cycle — Information Systems Engineering and Management",
+      fr: "Cycle ingénieur — Ingénierie et Management des Systèmes d'Information",
+    },
     organization: "École Nationale Polytechnique d'Oran",
-    detail: "Oran, Algeria",
+    detail: { en: "Oran, Algeria", fr: "Oran, Algérie" },
   },
   {
     period: "2022 — 2024",
-    title: "Preparatory classes",
+    title: { en: "Preparatory classes", fr: "Classes préparatoires" },
     organization: "École Nationale Polytechnique d'Oran",
-    detail: "Oran, Algeria",
+    detail: { en: "Oran, Algeria", fr: "Oran, Algérie" },
   },
   {
     period: "2021 — 2022",
     title: "Baccalauréat — Maths Techniques",
     organization: "Mention Bien",
-    detail: "Mostaganem, Algeria",
+    detail: { en: "Mostaganem, Algeria", fr: "Mostaganem, Algérie" },
   },
 ];
 
+const mostaganem = { en: "Mostaganem, Algeria", fr: "Mostaganem, Algérie" };
+
 export const experiences = [
   {
-    period: "2 months",
+    period: { en: "2 months", fr: "2 mois" },
+    location: mostaganem,
     company: "EPM",
     companyFull: "Entreprise Portuaire de Mostaganem",
-    role: "Full-stack development intern",
-    description:
-      "Designed and put into production a maintenance-management web application tracking equipment and interventions: requirements analysis, UML modelling, Django back end with role-based access control, Bootstrap interface and technical documentation. Containerised with Docker, CI/CD pipeline and deployment on a Linux server behind Nginx.",
+    role: { en: "Full-stack development intern", fr: "Stagiaire en développement full-stack" },
+    description: {
+      en: "Designed and put into production a maintenance-management web application tracking equipment and interventions: requirements analysis, UML modelling, Django back end with role-based access control, Bootstrap interface and technical documentation. Containerised with Docker, CI/CD pipeline and deployment on a Linux server behind Nginx.",
+      fr: "Conception et mise en production d'une application web de gestion de la maintenance assurant le suivi des équipements et des interventions : analyse des besoins, modélisation UML, back end Django avec contrôle d'accès par rôles, interface Bootstrap et documentation technique. Conteneurisation avec Docker, pipeline CI/CD et déploiement sur un serveur Linux derrière Nginx.",
+    },
     tags: ["Python", "Django", "RBAC", "Docker", "CI/CD", "Nginx"],
   },
   {
-    period: "1 month",
+    period: { en: "1 month", fr: "1 mois" },
+    location: mostaganem,
     company: "BDL",
     companyFull: "Banque de Développement Local",
-    role: "Development & database intern",
-    description:
-      "Developed an Odoo module for managing and tracking leave requests, and learned Oracle administration: users, privileges, backup and restore.",
+    role: { en: "Development & database intern", fr: "Stagiaire en développement et bases de données" },
+    description: {
+      en: "Developed an Odoo module for managing and tracking leave requests, and learned Oracle administration: users, privileges, backup and restore.",
+      fr: "Développement d'un module Odoo de gestion et de suivi des demandes de congé, et initiation à l'administration Oracle : utilisateurs, privilèges, sauvegarde et restauration.",
+    },
     tags: ["Odoo", "Python", "Oracle"],
   },
   {
-    period: "1 month",
+    period: { en: "1 month", fr: "1 mois" },
+    location: mostaganem,
     company: "Algérie Télécom",
     companyFull: "Algérie Télécom",
-    role: "Networks & IT support intern",
-    description:
-      "Handled incidents and support requests with GLPI, and worked with network equipment and security best practices.",
-    tags: ["GLPI", "Networking", "Security"],
+    role: { en: "Networks & IT support intern", fr: "Stagiaire réseaux et support informatique" },
+    description: {
+      en: "Handled incidents and support requests with GLPI, and worked with network equipment and security best practices.",
+      fr: "Traitement des incidents et des demandes de support avec GLPI, et travail sur les équipements réseau et les bonnes pratiques de sécurité.",
+    },
+    tags: ["GLPI", { en: "Networking", fr: "Réseaux" }, { en: "Security", fr: "Sécurité" }],
   },
 ];
 
@@ -80,16 +99,26 @@ export const projects = [
   {
     number: "01",
     name: "StaffUp",
-    type: "Staffing platform for IT consulting firms",
+    type: { en: "Staffing platform for IT consulting firms", fr: "Plateforme de staffing pour ESN" },
     year: "2026",
-    description:
-      "Manages consultants, their skills, client missions and assignments, and recommends the best consultants for each mission.",
-    points: [
-      "Skill-based matching that scores consultants by required skills and level, and checks their availability",
-      "AI analysis of mission descriptions with Spring AI and Ollama to extract required skills, with a keyword fallback",
-      "Business rules for assignments (no overlaps, mission dates), staffing dashboard with bench and skill demand",
-      "JWT authentication with roles, Flyway migrations, Testcontainers integration tests, GitHub Actions CI",
-    ],
+    description: {
+      en: "Manages consultants, their skills, client missions and assignments, and recommends the best consultants for each mission.",
+      fr: "Gère les consultants, leurs compétences, les missions clients et les affectations, et recommande les meilleurs consultants pour chaque mission.",
+    },
+    points: {
+      en: [
+        "Skill-based matching that scores consultants by required skills and level, and checks their availability",
+        "AI analysis of mission descriptions with Spring AI and Ollama to extract required skills, with a keyword fallback",
+        "Business rules for assignments (no overlaps, mission dates), staffing dashboard with bench and skill demand",
+        "JWT authentication with roles, Flyway migrations, Testcontainers integration tests, GitHub Actions CI",
+      ],
+      fr: [
+        "Matching par compétences qui note les consultants selon les compétences et le niveau requis, et vérifie leur disponibilité",
+        "Analyse IA des descriptions de mission avec Spring AI et Ollama pour extraire les compétences requises, avec repli par mots-clés",
+        "Règles métier pour les affectations (pas de chevauchement, dates de mission), tableau de bord de staffing avec intercontrat et demande par compétence",
+        "Authentification JWT avec rôles, migrations Flyway, tests d'intégration Testcontainers, CI GitHub Actions",
+      ],
+    },
     stack: ["Java 21", "Spring Boot 4", "Spring AI", "PostgreSQL", "React", "TypeScript", "Docker"],
     links: [{ label: "GitHub", url: repo("StaffUp") }],
     demo: "https://staffup.onrender.com",
@@ -99,16 +128,26 @@ export const projects = [
   {
     number: "02",
     name: "FlowDesk",
-    type: "IT service management platform",
+    type: { en: "IT service management platform", fr: "Plateforme de gestion des services informatiques" },
     year: "2026",
-    description:
-      "A help-desk application where employees submit support requests and the IT team triages, assigns, tracks and resolves them.",
-    points: [
-      "Ticket workflow with validated status transitions, priorities and SLA due dates",
-      "Role-based access control with editable permissions, applied without re-login",
-      "Internal notes, time-tracked interventions, full audit trail and team dashboard",
-      "36 integration tests on real PostgreSQL (Testcontainers), Docker and CI",
-    ],
+    description: {
+      en: "A help-desk application where employees submit support requests and the IT team triages, assigns, tracks and resolves them.",
+      fr: "Une application de help desk où les employés soumettent leurs demandes de support et où l'équipe informatique les trie, les assigne, les suit et les résout.",
+    },
+    points: {
+      en: [
+        "Ticket workflow with validated status transitions, priorities and SLA due dates",
+        "Role-based access control with editable permissions, applied without re-login",
+        "Internal notes, time-tracked interventions, full audit trail and team dashboard",
+        "36 integration tests on real PostgreSQL (Testcontainers), Docker and CI",
+      ],
+      fr: [
+        "Workflow de tickets avec transitions de statut validées, priorités et échéances SLA",
+        "Contrôle d'accès par rôles avec permissions modifiables, appliquées sans reconnexion",
+        "Notes internes, interventions avec suivi du temps, historique d'audit complet et tableau de bord d'équipe",
+        "36 tests d'intégration sur un vrai PostgreSQL (Testcontainers), Docker et CI",
+      ],
+    },
     stack: ["Java 21", "Spring Boot 4", "Spring Security", "PostgreSQL", "React", "TypeScript"],
     links: [
       { label: "Backend", url: repo("flowdesk-backend") },
@@ -120,16 +159,26 @@ export const projects = [
   {
     number: "03",
     name: "StockPilot",
-    type: "Inventory & purchasing platform",
+    type: { en: "Inventory & purchasing platform", fr: "Plateforme de gestion des stocks et des achats" },
     year: "2026",
-    description:
-      "Tracks products and stock across several warehouses, handles purchase orders from draft to delivery and predicts stockouts.",
-    points: [
-      "Transactional stock movements with row locking: stock can never go negative, even under concurrent requests",
-      "Weighted average cost, purchase orders with partial deliveries",
-      "Stockout forecast and reorder suggestions with pandas, turned into draft orders in one click",
-      "CSV / Excel exports, 61 pytest tests, Docker and CI",
-    ],
+    description: {
+      en: "Tracks products and stock across several warehouses, handles purchase orders from draft to delivery and predicts stockouts.",
+      fr: "Suit les produits et les stocks sur plusieurs entrepôts, gère les bons de commande du brouillon à la livraison et prévoit les ruptures de stock.",
+    },
+    points: {
+      en: [
+        "Transactional stock movements with row locking: stock can never go negative, even under concurrent requests",
+        "Weighted average cost, purchase orders with partial deliveries",
+        "Stockout forecast and reorder suggestions with pandas, turned into draft orders in one click",
+        "CSV / Excel exports, 61 pytest tests, Docker and CI",
+      ],
+      fr: [
+        "Mouvements de stock transactionnels avec verrouillage de lignes : le stock ne peut jamais devenir négatif, même avec des requêtes concurrentes",
+        "Coût moyen pondéré, bons de commande avec livraisons partielles",
+        "Prévision des ruptures et suggestions de réapprovisionnement avec pandas, transformées en commandes brouillon en un clic",
+        "Exports CSV / Excel, 61 tests pytest, Docker et CI",
+      ],
+    },
     stack: ["Python", "Django REST Framework", "pandas", "PostgreSQL", "React", "TypeScript"],
     links: [
       { label: "Backend", url: repo("stockpilot-backend") },
@@ -141,16 +190,26 @@ export const projects = [
   {
     number: "04",
     name: "DocuMind",
-    type: "AI document assistant (RAG)",
+    type: { en: "AI document assistant (RAG)", fr: "Assistant documentaire IA (RAG)" },
     year: "2026",
-    description:
-      "Ask questions about your PDFs and get answers grounded in your documents, with every statement linked to its source page.",
-    points: [
-      "RAG pipeline: PDF extraction and chunking, local embeddings, hybrid vector and full-text search with pgvector",
-      "Answers from a free local model (Ollama) or from Claude, streamed with clickable citations",
-      "Refuses to answer when the documents don't contain the information, per-user data isolation",
-      "Evaluation set measuring retrieval and answer quality",
-    ],
+    description: {
+      en: "Ask questions about your PDFs and get answers grounded in your documents, with every statement linked to its source page.",
+      fr: "Posez des questions sur vos PDF et obtenez des réponses fondées sur vos documents, chaque affirmation étant reliée à sa page source.",
+    },
+    points: {
+      en: [
+        "RAG pipeline: PDF extraction and chunking, local embeddings, hybrid vector and full-text search with pgvector",
+        "Answers from a free local model (Ollama) or from Claude, streamed with clickable citations",
+        "Refuses to answer when the documents don't contain the information, per-user data isolation",
+        "Evaluation set measuring retrieval and answer quality",
+      ],
+      fr: [
+        "Pipeline RAG : extraction et découpage des PDF, embeddings locaux, recherche hybride vectorielle et plein texte avec pgvector",
+        "Réponses d'un modèle local gratuit (Ollama) ou de Claude, diffusées en streaming avec des citations cliquables",
+        "Refuse de répondre quand les documents ne contiennent pas l'information, isolation des données par utilisateur",
+        "Jeu d'évaluation mesurant la qualité de la recherche et des réponses",
+      ],
+    },
     stack: ["Python", "FastAPI", "pgvector", "LLM", "RAG", "React", "TypeScript"],
     links: [
       { label: "Backend", url: repo("documind-backend") },
@@ -164,8 +223,12 @@ export const projects = [
 export const skills = [
   { category: "Backend", items: ["Java", "Spring Boot", "Spring Security", "Python", "Django REST Framework", "FastAPI", "REST APIs", "JWT"] },
   { category: "Frontend", items: ["TypeScript", "JavaScript", "React", "Tailwind CSS", "HTML", "CSS"] },
-  { category: "Data & AI", items: ["PostgreSQL", "pgvector", "MySQL", "Oracle", "SQL", "pandas", "RAG", "LLMs (Ollama, Claude)"] },
-  { category: "Tools & practices", items: ["Docker", "Git / GitHub", "GitHub Actions", "Nginx", "JUnit", "pytest", "Testcontainers", "UML"] },
+  { category: { en: "Data & AI", fr: "Données & IA" }, items: ["PostgreSQL", "pgvector", "MySQL", "Oracle", "SQL", "pandas", "RAG", "LLMs (Ollama, Claude)"] },
+  { category: { en: "Tools & practices", fr: "Outils & pratiques" }, items: ["Docker", "Git / GitHub", "GitHub Actions", "Nginx", "JUnit", "pytest", "Testcontainers", "UML"] },
 ];
 
-export const languages = ["Arabic (native)", "French (B2)", "English (C1)"];
+export const languages = [
+  { en: "Arabic (native)", fr: "Arabe (langue maternelle)" },
+  { en: "French (B2)", fr: "Français (B2)" },
+  { en: "English (C1)", fr: "Anglais (C1)" },
+];
