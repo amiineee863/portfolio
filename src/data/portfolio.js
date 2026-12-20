@@ -258,6 +258,6 @@ export const skills = [
 
 export const languages = [
   { en: "Arabic (native)", fr: "Arabe (langue maternelle)" },
-  { en: "French (B2)", fr: "Français (B2)" },
+  { en: "French (C1)", fr: "Français (C1)" },
   { en: "English (C1)", fr: "Anglais (C1)" },
 ];
