@@ -12,8 +12,8 @@ export default function Projects() {
         eyebrow={t({ en: "Selected work", fr: "Sélection de travaux" })}
         title={t({ en: "Projects", fr: "Projets" })}
         description={t({
-          en: "Complete applications, each with an API, a database, a React interface, automated tests, Docker and CI. Code and documentation are on GitHub.",
-          fr: "Des applications complètes, chacune avec une API, une base de données, une interface React, des tests automatisés, Docker et une CI. Le code et la documentation sont sur GitHub.",
+          en: "Full-stack applications with a React interface and a back-end payment engine, all with an API, a database, automated tests and CI. Code and documentation are on GitHub.",
+          fr: "Des applications full-stack avec une interface React et un moteur de paiement back-end, tous avec une API, une base de données, des tests automatisés et une CI. Le code et la documentation sont sur GitHub.",
         })}
       />
       <div className="project-list">
@@ -54,7 +54,7 @@ export default function Projects() {
                 : `${project.name} ${t({ en: "on GitHub", fr: "sur GitHub" })}`}
             >
               {project.image ? (
-                <img src={project.image} alt={`${t({ en: "Screenshot of", fr: "Capture d'écran de" })} ${project.name}`} loading="lazy" />
+                <img src={project.image} alt={project.imageAlt ? t(project.imageAlt) : `${t({ en: "Screenshot of", fr: "Capture d'écran de" })} ${project.name}`} loading="lazy" />
               ) : (
                 <span className="project-placeholder">
                   <span className="project-mark">{project.mark}</span>

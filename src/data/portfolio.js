@@ -127,6 +127,35 @@ export const projects = [
   },
   {
     number: "02",
+    name: "Mini Payment Engine",
+    type: { en: "Payment engine (REST API)", fr: "Moteur de paiement (API REST)" },
+    year: "2026",
+    description: {
+      en: "A small payment engine that creates, authorizes, captures, cancels and refunds payments, built to practise software design on a subject where mistakes are costly.",
+      fr: "Un petit moteur de paiement qui crée, autorise, capture, annule et rembourse des paiements, pour pratiquer la conception logicielle sur un sujet où les erreurs coûtent cher.",
+    },
+    points: {
+      en: [
+        "Hexagonal architecture with a plain Java domain, enforced by ArchUnit tests",
+        "State, Strategy, Chain of Responsibility, Adapter and Observer, each solving a real need explained in the README",
+        "Idempotent requests and row locking: no double capture or excess refund, tested with simultaneous requests",
+        "Test-driven development visible in the Git history, 70 tests (JUnit 5, Testcontainers) and CI",
+      ],
+      fr: [
+        "Architecture hexagonale avec un domaine en Java pur, vérifiée par des tests ArchUnit",
+        "State, Strategy, Chain of Responsibility, Adapter et Observer, chacun répondant à un vrai besoin expliqué dans le README",
+        "Requêtes idempotentes et verrouillage de lignes : ni double capture ni remboursement excessif, testé avec des requêtes simultanées",
+        "Développement piloté par les tests visible dans l'historique Git, 70 tests (JUnit 5, Testcontainers) et CI",
+      ],
+    },
+    stack: ["Java 21", "Spring Boot 4", "PostgreSQL", "JUnit 5", "ArchUnit", "Testcontainers"],
+    links: [{ label: "GitHub", url: repo("mini-payment-engine") }],
+    image: asset("projects/mini-payment-engine.png"),
+    imageAlt: { en: "State diagram of a payment", fr: "Diagramme d'états d'un paiement" },
+    mark: "MP",
+  },
+  {
+    number: "03",
     name: "FlowDesk",
     type: { en: "IT service management platform", fr: "Plateforme de gestion des services informatiques" },
     year: "2026",
@@ -157,7 +186,7 @@ export const projects = [
     mark: "FD",
   },
   {
-    number: "03",
+    number: "04",
     name: "StockPilot",
     type: { en: "Inventory & purchasing platform", fr: "Plateforme de gestion des stocks et des achats" },
     year: "2026",
@@ -188,7 +217,7 @@ export const projects = [
     mark: "SP",
   },
   {
-    number: "04",
+    number: "05",
     name: "DocuMind",
     type: { en: "AI document assistant (RAG)", fr: "Assistant documentaire IA (RAG)" },
     year: "2026",
