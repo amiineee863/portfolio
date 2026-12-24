@@ -12,8 +12,8 @@ export default function Projects() {
         eyebrow={t({ en: "Selected work", fr: "Sélection de travaux" })}
         title={t({ en: "Projects", fr: "Projets" })}
         description={t({
-          en: "Full-stack applications with a React interface and a back-end payment engine, all with an API, a database, automated tests and CI. Code and documentation are on GitHub.",
-          fr: "Des applications full-stack avec une interface React et un moteur de paiement back-end, tous avec une API, une base de données, des tests automatisés et une CI. Le code et la documentation sont sur GitHub.",
+          en: "Applications built around a real need, each with an API, a database, automated tests and CI. Code and documentation are on GitHub.",
+          fr: "Des applications construites autour d'un vrai besoin, chacune avec une API, une base de données, des tests automatisés et une CI. Le code et la documentation sont sur GitHub.",
         })}
       />
       <div className="project-list">

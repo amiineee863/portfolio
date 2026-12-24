@@ -15,18 +15,18 @@ export default function About() {
       <div className="about-layout">
         <div className="about-main">
           {lang === "fr"
-            ? <h3>Développeur full-stack,<br />étudiant à Lille.</h3>
-            : <h3>Full-stack developer,<br />studying in Lille.</h3>}
+            ? <h3>Ingénieur logiciel,<br />étudiant à Lille.</h3>
+            : <h3>Software engineer,<br />studying in Lille.</h3>}
           <p>{t(profile.intro)}</p>
           <p>{t({
-            en: "I mostly work with Spring Boot, Django and React, and I'm currently learning DevOps. I'm looking for an internship where I can work on a real product with an experienced team.",
-            fr: "Je travaille principalement avec Spring Boot, Django et React, et j'apprends actuellement le DevOps. Je recherche un stage où je pourrai travailler sur un vrai produit avec une équipe expérimentée.",
+            en: "What I enjoy most is understanding a real problem and building the application that solves it, from the first requirements to deployment. I work across the back end, the front end and the data, I pick up a new technology when the problem calls for it, and I'm currently learning DevOps and the cloud. I'm looking for an internship where I can build useful things with an experienced team.",
+            fr: "Ce que j'aime le plus, c'est comprendre un vrai problème et construire l'application qui le résout, du recueil des besoins jusqu'au déploiement. Je travaille aussi bien sur le back-end que sur le front-end et les données, j'apprends une nouvelle technologie quand le problème le demande, et je me forme actuellement au DevOps et au cloud. Je recherche un stage où construire des choses utiles avec une équipe expérimentée.",
           })}</p>
         </div>
         <div className="about-aside">
           <div className="about-point"><GraduationCap /><div><strong>{t({ en: "Studying", fr: "Études" })}</strong><span>M1 MIAGE, Université de Lille</span></div></div>
-          <div className="about-point"><Layers /><div><strong>Stack</strong><span>Spring Boot, Django, React</span></div></div>
-          <div className="about-point"><Wrench /><div><strong>{t({ en: "Learning", fr: "En apprentissage" })}</strong><span>{t({ en: "DevOps: Docker, CI/CD, deployment", fr: "DevOps : Docker, CI/CD, déploiement" })}</span></div></div>
+          <div className="about-point"><Layers /><div><strong>{t({ en: "What I do", fr: "Ce que je fais" })}</strong><span>{t({ en: "Back end, front end, data", fr: "Back-end, front-end, données" })}</span></div></div>
+          <div className="about-point"><Wrench /><div><strong>{t({ en: "Learning", fr: "En apprentissage" })}</strong><span>{t({ en: "DevOps & cloud: Docker, CI/CD, deployment", fr: "DevOps et cloud : Docker, CI/CD, déploiement" })}</span></div></div>
           <div className="availability-note"><span className="availability-dot" /> {t(profile.availability)}</div>
         </div>
       </div>

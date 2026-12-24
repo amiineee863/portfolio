@@ -5,16 +5,16 @@ export const profile = {
   lastName: "HADJ ALI",
   shortName: "Elamine.",
   location: "Lille, France",
-  role: { en: "Full-stack developer", fr: "Développeur full-stack" },
+  role: { en: "Software engineer", fr: "Ingénieur logiciel" },
   headline: {
-    en: "M1 MIAGE student and full-stack developer (Spring Boot, Django, React). Looking for an internship this year.",
-    fr: "Étudiant en M1 MIAGE et développeur full-stack (Spring Boot, Django, React). À la recherche d'un stage cette année.",
+    en: "M1 MIAGE student and software engineer. I like turning real-life problems into applications people actually use. Looking for an internship from February 2027.",
+    fr: "Étudiant en M1 MIAGE et ingénieur logiciel. J'aime transformer des problèmes concrets en applications réellement utiles. À la recherche d'un stage à partir de février 2027.",
   },
   intro: {
     en: "I'm a first-year Master's student in MIAGE at Université de Lille. Before that, I did two years of preparatory classes and an engineering year in information systems at École Nationale Polytechnique d'Oran.",
     fr: "Je suis étudiant en première année de Master MIAGE à l'Université de Lille. Auparavant, j'ai suivi deux années de classes préparatoires et une année du cycle ingénieur en systèmes d'information à l'École Nationale Polytechnique d'Oran.",
   },
-  availability: { en: "Looking for an internship this year", fr: "À la recherche d'un stage cette année" },
+  availability: { en: "Looking for an internship from February 2027", fr: "À la recherche d'un stage dès février 2027" },
   email: "hadjali.mohamed.elamine@gmail.com",
   github: "https://github.com/amiineee863",
   linkedin: "https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/",
@@ -127,6 +127,35 @@ export const projects = [
   },
   {
     number: "02",
+    name: "StageTracker",
+    type: { en: "Internship search tracker", fr: "Suivi de recherche de stage" },
+    year: "2026",
+    description: {
+      en: "An app I built for my own internship search: every morning it fetches offers from the France Travail API, scores them against my skills, and I track each application until I get an answer.",
+      fr: "Une appli que j'ai créée pour ma propre recherche de stage : chaque matin elle récupère les offres de l'API France Travail, les note selon mes compétences, et je suis chaque candidature jusqu'à la réponse.",
+    },
+    points: {
+      en: [
+        "Daily job calling the France Travail API (OAuth2), duplicates removed by a database constraint, and a 0–100 score that can be explained",
+        "Kanban board that only accepts valid status changes, with full history and follow-up reminders",
+        "Two simultaneous moves of the same card can't overwrite each other, tested with concurrent requests",
+        "Dashboard and CSV export for Power BI, 72 tests (Vitest, Testcontainers), Docker and CI",
+      ],
+      fr: [
+        "Job quotidien qui interroge l'API France Travail (OAuth2), doublons supprimés par une contrainte en base, et un score de 0 à 100 explicable",
+        "Tableau Kanban qui n'accepte que les changements de statut valides, avec historique complet et rappels de relance",
+        "Deux déplacements simultanés de la même carte ne peuvent pas s'écraser, testé avec des requêtes concurrentes",
+        "Tableau de bord et export CSV pour Power BI, 72 tests (Vitest, Testcontainers), Docker et CI",
+      ],
+    },
+    stack: ["Node.js", "NestJS", "TypeScript", "PostgreSQL", "Vue 3", "Pinia", "Docker"],
+    links: [{ label: "GitHub", url: repo("stage-tracker") }],
+    image: asset("projects/stage-tracker.png"),
+    imageAlt: { en: "Kanban board of internship applications", fr: "Tableau Kanban des candidatures de stage" },
+    mark: "ST",
+  },
+  {
+    number: "03",
     name: "Mini Payment Engine",
     type: { en: "Payment engine (REST API)", fr: "Moteur de paiement (API REST)" },
     year: "2026",
@@ -155,7 +184,7 @@ export const projects = [
     mark: "MP",
   },
   {
-    number: "03",
+    number: "04",
     name: "FlowDesk",
     type: { en: "IT service management platform", fr: "Plateforme de gestion des services informatiques" },
     year: "2026",
@@ -186,7 +215,7 @@ export const projects = [
     mark: "FD",
   },
   {
-    number: "04",
+    number: "05",
     name: "StockPilot",
     type: { en: "Inventory & purchasing platform", fr: "Plateforme de gestion des stocks et des achats" },
     year: "2026",
@@ -217,7 +246,7 @@ export const projects = [
     mark: "SP",
   },
   {
-    number: "05",
+    number: "06",
     name: "DocuMind",
     type: { en: "AI document assistant (RAG)", fr: "Assistant documentaire IA (RAG)" },
     year: "2026",
@@ -250,9 +279,9 @@ export const projects = [
 ];
 
 export const skills = [
-  { category: "Backend", items: ["Java", "Spring Boot", "Spring Security", "Python", "Django REST Framework", "FastAPI", "REST APIs", "JWT"] },
-  { category: "Frontend", items: ["TypeScript", "JavaScript", "React", "Tailwind CSS", "HTML", "CSS"] },
-  { category: { en: "Data & AI", fr: "Données & IA" }, items: ["PostgreSQL", "pgvector", "MySQL", "Oracle", "SQL", "pandas", "RAG", "LLMs (Ollama, Claude)"] },
+  { category: "Backend", items: ["Java", "Spring Boot", "Spring Security", "Node.js", "NestJS", "Python", "Django REST Framework", "FastAPI", "REST APIs", "JWT"] },
+  { category: "Frontend", items: ["TypeScript", "JavaScript", "React", "Vue.js", "Pinia", "Tailwind CSS", "HTML", "CSS"] },
+  { category: { en: "Data & AI", fr: "Données & IA" }, items: ["PostgreSQL", "pgvector", "MySQL", "Oracle", "SQL", "pandas", "Power BI", "RAG", "LLMs (Ollama, Claude)"] },
   { category: { en: "Tools & practices", fr: "Outils & pratiques" }, items: ["Docker", "Git / GitHub", "GitHub Actions", "Nginx", "JUnit", "pytest", "Testcontainers", "UML"] },
 ];
 
