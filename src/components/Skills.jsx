@@ -1,5 +1,5 @@
 import SectionHeading from "./SectionHeading";
-import { languages, skills } from "../data/portfolio";
+import { interests, languages, skills } from "../data/portfolio";
 import { useLang } from "../i18n";
 
 export default function Skills() {
@@ -25,6 +25,10 @@ export default function Skills() {
         <div className="skill-group">
           <h3>{t({ en: "Languages", fr: "Langues" })}</h3>
           <div className="tag-list">{languages.map((item, index) => <span className="tag" key={index}>{t(item)}</span>)}</div>
+        </div>
+        <div className="skill-group">
+          <h3>{t({ en: "Interests", fr: "Centres d'intérêt" })}</h3>
+          <div className="tag-list">{interests.map((item, index) => <span className="tag" key={index}>{t(item)}</span>)}</div>
         </div>
       </div>
     </section>

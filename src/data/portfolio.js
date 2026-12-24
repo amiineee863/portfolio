@@ -56,7 +56,7 @@ const mostaganem = { en: "Mostaganem, Algeria", fr: "Mostaganem, Algérie" };
 
 export const experiences = [
   {
-    period: { en: "2 months", fr: "2 mois" },
+    period: { en: "Feb – Apr 2026", fr: "Févr. – avr. 2026" },
     location: mostaganem,
     company: "EPM",
     companyFull: "Entreprise Portuaire de Mostaganem",
@@ -68,7 +68,7 @@ export const experiences = [
     tags: ["Python", "Django", "RBAC", "Docker", "CI/CD", "Nginx"],
   },
   {
-    period: { en: "1 month", fr: "1 mois" },
+    period: { en: "Apr – May 2025", fr: "Avr. – mai 2025" },
     location: mostaganem,
     company: "BDL",
     companyFull: "Banque de Développement Local",
@@ -80,7 +80,7 @@ export const experiences = [
     tags: ["Odoo", "Python", "Oracle"],
   },
   {
-    period: { en: "1 month", fr: "1 mois" },
+    period: { en: "Jan – Feb 2025", fr: "Janv. – févr. 2025" },
     location: mostaganem,
     company: "Algérie Télécom",
     companyFull: "Algérie Télécom",
@@ -148,7 +148,7 @@ export const projects = [
         "Tableau de bord et export CSV pour Power BI, 72 tests (Vitest, Testcontainers), Docker et CI",
       ],
     },
-    stack: ["Node.js", "NestJS", "TypeScript", "PostgreSQL", "Vue 3", "Pinia", "Docker"],
+    stack: ["Node.js", "NestJS", "TypeScript", "PostgreSQL", "Vue 3", "Docker"],
     links: [{ label: "GitHub", url: repo("stage-tracker") }],
     image: asset("projects/stage-tracker.png"),
     imageAlt: { en: "Kanban board of internship applications", fr: "Tableau Kanban des candidatures de stage" },
@@ -280,7 +280,7 @@ export const projects = [
 
 export const skills = [
   { category: "Backend", items: ["Java", "Spring Boot", "Spring Security", "Node.js", "NestJS", "Python", "Django REST Framework", "FastAPI", "REST APIs", "JWT"] },
-  { category: "Frontend", items: ["TypeScript", "JavaScript", "React", "Vue.js", "Pinia", "Tailwind CSS", "HTML", "CSS"] },
+  { category: "Frontend", items: ["TypeScript", "JavaScript", "React", "Vue.js", "Tailwind CSS", "HTML", "CSS"] },
   { category: { en: "Data & AI", fr: "Données & IA" }, items: ["PostgreSQL", "pgvector", "MySQL", "Oracle", "SQL", "pandas", "Power BI", "RAG", "LLMs (Ollama, Claude)"] },
   { category: { en: "Tools & practices", fr: "Outils & pratiques" }, items: ["Docker", "Git / GitHub", "GitHub Actions", "Nginx", "JUnit", "pytest", "Testcontainers", "UML"] },
 ];
@@ -289,4 +289,11 @@ export const languages = [
   { en: "Arabic (native)", fr: "Arabe (langue maternelle)" },
   { en: "French (C1)", fr: "Français (C1)" },
   { en: "English (C1)", fr: "Anglais (C1)" },
+];
+
+export const interests = [
+  { en: "Football", fr: "Football" },
+  { en: "Anime", fr: "Anime" },
+  { en: "Chess", fr: "Échecs" },
+  { en: "Swimming", fr: "Natation" },
 ];
