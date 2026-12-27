@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, FileText, Github, Linkedin, Mail } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { profile } from "../data/portfolio";
 import { useLang } from "../i18n";
@@ -33,7 +33,7 @@ export default function Contact() {
           <a className="contact-email" href={`mailto:${profile.email}`}><Mail size={17} />{profile.email}<ArrowUpRight size={15} /></a>
           <a className="contact-social" href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} /></a>
           <a className="contact-social" href={profile.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={14} /></a>
-          <a className="button button-outline contact-resume" href={profile.resume} download><Download size={16} /> {t({ en: "Download my CV (PDF)", fr: "Télécharger mon CV (PDF)" })}</a>
+          <a className="button button-outline contact-resume cv-button" href={profile.resume} target="_blank" rel="noreferrer"><FileText size={16} /> {t({ en: "View my CV (PDF)", fr: "Voir mon CV (PDF)" })}</a>
         </div>
         <form className="contact-form" onSubmit={handleSubmit}>
           <label>{t({ en: "Name", fr: "Nom" })}<input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder={t({ en: "Your name", fr: "Votre nom" })} /></label>

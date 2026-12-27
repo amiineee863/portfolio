@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, Download, MapPin } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, FileText, MapPin } from "lucide-react";
 import { profile } from "../data/portfolio";
 import { useLang } from "../i18n";
 
@@ -12,8 +12,8 @@ export default function Home() {
         <h1>{profile.firstName}<br />{profile.lastName}</h1>
         <p className="hero-intro">{t(profile.headline)}</p>
         <div className="hero-actions">
-          <a className="button button-dark" href={profile.resume} download>
-            <Download size={16} /> {t({ en: "Download CV", fr: "Télécharger le CV" })}
+          <a className="button button-dark cv-button" href={profile.resume} target="_blank" rel="noreferrer">
+            <FileText size={16} /> {t({ en: "View CV", fr: "Voir le CV" })}
           </a>
           <a className="button button-outline" href="#projects">
             {t({ en: "View projects", fr: "Voir les projets" })} <ArrowDownRight size={16} />

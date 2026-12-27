@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Download, Menu, Moon, Sun, X } from "lucide-react";
+import { FileText, Menu, Moon, Sun, X } from "lucide-react";
 import { profile } from "../data/portfolio";
 import { useLang } from "../i18n";
 
@@ -28,14 +28,14 @@ export default function Navbar({ theme, onToggleTheme, onToggleLang }) {
         {links.map(([label, href]) => (
           <a key={href} href={href} onClick={closeMenu}>{t(label)}</a>
         ))}
-        <a className="nav-resume-mobile" href={profile.resume} download onClick={closeMenu}>
-          <Download size={15} /> {t({ en: "Download CV", fr: "Télécharger le CV" })}
+        <a className="nav-resume-mobile" href={profile.resume} target="_blank" rel="noreferrer" onClick={closeMenu}>
+          <FileText size={15} /> {t({ en: "View CV", fr: "Voir le CV" })}
         </a>
       </nav>
 
       <div className="header-actions">
-        <a className="resume-button" href={profile.resume} download>
-          <Download size={14} /> CV
+        <a className="resume-button" href={profile.resume} target="_blank" rel="noreferrer">
+          <FileText size={14} /> CV
         </a>
         <button
           className={`theme-toggle lang-toggle ${lang === "fr" ? "is-on" : ""}`}

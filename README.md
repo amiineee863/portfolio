@@ -25,7 +25,7 @@ npm run preview
 ## Content
 All text lives in `src/data/portfolio.js`: profile, experience, projects, skills and education.
 
-- **CV**: the "Download CV" buttons serve `public/cv/CV-Mohamed-Elamine-Hadj-Ali.pdf`. Replace that file to update the CV (keep the name, or change `profile.resume`).
+- **CV**: the "View CV" buttons open `public/cv/CV-Mohamed-Elamine-Hadj-Ali.pdf` in a new tab, where visitors can preview and download it. Replace that file to update the CV (keep the name, or change `profile.resume`).
 - **Project screenshots**: `public/projects/`. A project without a screenshot shows its `visual` or `mark` instead.
 
 The project uses React, Vite, plain CSS and Lucide icons. No backend is required.
