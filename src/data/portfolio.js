@@ -7,14 +7,14 @@ export const profile = {
   location: "Lille, France",
   role: { en: "Software engineer", fr: "Ingénieur logiciel" },
   headline: {
-    en: "M1 MIAGE student and software engineer. I like turning real-life problems into applications people actually use. Looking for a 3 to 6 month internship from February 2027.",
-    fr: "Étudiant en M1 MIAGE et ingénieur logiciel. J'aime transformer des problèmes concrets en applications réellement utiles. À la recherche d'un stage de 3 à 6 mois à partir de février 2027.",
+    en: "M1 MIAGE student and software engineer. I like turning real-life problems into applications people actually use. Available for a 3 to 6 month internship from February 2027.",
+    fr: "Étudiant en M1 MIAGE et ingénieur logiciel. J'aime transformer des problèmes concrets en applications réellement utiles. Disponible pour un stage de 3 à 6 mois à partir de février 2027.",
   },
   intro: {
     en: "I'm a first-year Master's student in MIAGE at Université de Lille. Before that, I did two years of preparatory classes and an engineering year in information systems at École Nationale Polytechnique d'Oran.",
     fr: "Je suis étudiant en première année de Master MIAGE à l'Université de Lille. Auparavant, j'ai suivi deux années de classes préparatoires et une année du cycle ingénieur en systèmes d'information à l'École Nationale Polytechnique d'Oran.",
   },
-  availability: { en: "Looking for a 3 to 6 month internship from February 2027", fr: "À la recherche d'un stage de 3 à 6 mois à partir de février 2027" },
+  availability: { en: "Available for a 3 to 6 month internship from February 2027", fr: "Disponible pour un stage de 3 à 6 mois à partir de février 2027" },
   email: "hadjali.mohamed.elamine@gmail.com",
   github: "https://github.com/amiineee863",
   linkedin: "https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/",
